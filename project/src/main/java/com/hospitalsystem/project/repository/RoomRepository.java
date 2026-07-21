@@ -1,5 +1,4 @@
 package com.hospitalsystem.project.repository;
-
 import com.hospitalsystem.project.model.Room;
 import org.springframework.data.jpa.repository.JpaRepository;
 
